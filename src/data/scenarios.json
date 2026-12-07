@@ -1,0 +1,8 @@
+{
+  "otpInvalid": "000000",
+  "otpExpired": "111111",
+  "panMismatch": "ABCPK9999Z",
+  "aadhaarFailureSuffix": "0000",
+  "bankFailureSuffix": "0000",
+  "esignTimeout": "000000"
+}
